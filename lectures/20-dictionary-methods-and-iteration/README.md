@@ -402,4 +402,4 @@ def get_all_games_of_console(data, console_name):
 Since the keys of a dictionary are unique, we do not need to check whether a game's name is already in `games`.
 [**Here's**](DictionaryIteration.py) the finished implementation.
 
-<sub>**Previous: [Python Dictionaries](/lectures/19-dictionaries/)** | **Next: [Comprehensions](/lectures/22-comprehensions/)**</sub>
+<sub>**Previous: [Python Dictionaries](/lectures/19-dictionaries/)** | **Next: [Introduction to Object-Oriented Programming](/lectures/23-oop-introduction/)**</sub>

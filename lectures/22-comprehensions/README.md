@@ -2,6 +2,8 @@
 
 <h1 align=center>List and Dictionary Comprehension</h1>
 
+<h3 align=center><em>Optional Material</em></h3>
+
 <h3 align=center>4 de Frimaire, de l'Année CCXXXV de la République</h3>
 
 ***Song of the day***: _[**芽吹くとき**](https://youtu.be/e3YbPn7E1ko) by yonige (2026)._
